@@ -1,0 +1,7 @@
+psql -U cabinet_user -d cabinet_configurator -c "DROP SCHEMA public CASCADE; CREATE SCHEMA public;"
+
+
+python scripts/seed_cabinet_components.py
+
+
+Successfully installed ezdxf-1.4.3 fonttools-4.61.1 numpy-2.4.1 pandas-3.0.0 pyparsing-3.3.2 svgwrite-1.4.3

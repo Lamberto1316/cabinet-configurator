@@ -1,0 +1,106 @@
+/* frontend/src/components/EnhancedComponentPalette/EnhancedComponentPalette.css */
+.draggable-component {
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.draggable-component:active {
+  opacity: 0.7;
+  transform: scale(0.98);
+}
+
+.component-group {
+  margin-bottom: 16px;
+}
+
+.group-header {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 8px 8px 0 0;
+  padding: 12px 16px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.group-items {
+  background: white;
+  border-radius: 0 0 8px 8px;
+  border: 1px solid #e0e0e0;
+  border-top: none;
+  padding: 8px;
+}
+
+.component-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 6px;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.component-item:hover {
+  background: #e3f2fd;
+  border-color: #1976d2;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.1);
+}
+
+.component-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1976d2;
+  color: white;
+  border-radius: 6px;
+  margin-right: 12px;
+  font-size: 14px;
+}
+
+.component-info {
+  flex: 1;
+}
+
+.component-name {
+  font-weight: 500;
+  font-size: 14px;
+  color: #212121;
+  margin-bottom: 2px;
+}
+
+.component-details {
+  font-size: 12px;
+  color: #666;
+  display: flex;
+  gap: 8px;
+}
+
+.component-price {
+  font-weight: 600;
+  color: #2e7d32;
+  font-size: 13px;
+}
+
+.drag-handle {
+  cursor: grab;
+  color: #757575;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.drag-handle:hover {
+  background: #e0e0e0;
+  color: #1976d2;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.component-item {
+  animation: fadeIn 0.3s ease-out;
+}

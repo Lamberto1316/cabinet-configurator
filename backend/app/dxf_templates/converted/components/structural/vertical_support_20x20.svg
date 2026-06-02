@@ -1,0 +1,25 @@
+<!-- backend/app/dxf_templates/converted/components/structural/vertical_support_20x20.svg -->
+<svg width="20" height="1800" viewBox="0 0 20 1800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="20" height="1800" fill="#aaa" stroke="#666" stroke-width="1"/>
+  <!-- Монтажные отверстия -->
+  <g fill="none" stroke="#333" stroke-width="0.5">
+    <circle cx="10" cy="50" r="2"/>
+    <circle cx="10" cy="150" r="2"/>
+    <circle cx="10" cy="250" r="2"/>
+    <circle cx="10" cy="350" r="2"/>
+    <circle cx="10" cy="450" r="2"/>
+    <circle cx="10" cy="550" r="2"/>
+    <circle cx="10" cy="650" r="2"/>
+    <circle cx="10" cy="750" r="2"/>
+    <circle cx="10" cy="850" r="2"/>
+    <circle cx="10" cy="950" r="2"/>
+    <circle cx="10" cy="1050" r="2"/>
+    <circle cx="10" cy="1150" r="2"/>
+    <circle cx="10" cy="1250" r="2"/>
+    <circle cx="10" cy="1350" r="2"/>
+    <circle cx="10" cy="1450" r="2"/>
+    <circle cx="10" cy="1550" r="2"/>
+    <circle cx="10" cy="1650" r="2"/>
+    <circle cx="10" cy="1750" r="2"/>
+  </g>
+</svg>

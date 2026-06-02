@@ -1,0 +1,8 @@
+AssemblyWorkspace.jsx:427 🧪 Тестируем API слоев...
+layersApi.js:135 📦 Загрузка шаблонов с параметрами: {}
+client.js:20 📤 API Request: GET http://localhost:8000/api/layers/templates
+f804dd65-fb9b-4f71-97ec-b1dc1f81def5:1 Access to XMLHttpRequest at 'http://localhost:8000/api/layers/templates' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+client.js:59 ❌ No response received: XMLHttpRequest {onreadystatechange: null, readyState: 4, timeout: 10000, withCredentials: false, upload: XMLHttpRequestUpload, …}
+layersApi.js:145 ❌ Ошибка загрузки шаблонов: Network Error
+AssemblyWorkspace.jsx:438 ❌ Тест API не удался: {message: 'Network Error', response: undefined, status: undefined}
+layersApi.js:140  GET http://localhost:8000/api/layers/templates net::ERR_FAILED 500 (Internal Server Error)

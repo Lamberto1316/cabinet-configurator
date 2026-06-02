@@ -1,0 +1,19 @@
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import AssembliesPage from './pages/AssembliesPage';
+import AssemblyWorkspace from './components/AssemblyWorkspace/AssemblyWorkspace';
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<Navigate to="/assemblies" replace />} />
+        <Route path="/assemblies" element={<AssembliesPage />} />
+        <Route path="/assembly/:id" element={<AssemblyWorkspace />} />
+        {/* Если кто-то зайдет по старой ссылке */}
+        <Route path="/assembly/new" element={<Navigate to="/assemblies" replace />} />
+      </Routes>
+    </Router>
+  );
+}
+
+export default App;

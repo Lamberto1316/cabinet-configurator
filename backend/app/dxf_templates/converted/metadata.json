@@ -1,0 +1,69 @@
+[
+  {
+    "name": "ЩО-70 20-60-10",
+    "original_file": "ЩО-70 20-60-10.dxf",
+    "svg_file": "enclosures/ЩО-70 20-60-10.svg",
+    "width_mm": 1000,
+    "height_mm": 2000,
+    "type": "enclosure",
+    "category": "shch70"
+  },
+  {
+    "name": "ЩО-70 20-60-60",
+    "original_file": "ЩО-70 20-60-60.dxf",
+    "svg_file": "enclosures/ЩО-70 20-60-60.svg",
+    "width_mm": 600,
+    "height_mm": 2000,
+    "type": "enclosure",
+    "category": "shch70"
+  },
+  {
+    "name": "ЩО-70 20-60-80",
+    "original_file": "ЩО-70 20-60-80.dxf",
+    "svg_file": "enclosures/ЩО-70 20-60-80.svg",
+    "width_mm": 800,
+    "height_mm": 2000,
+    "type": "enclosure",
+    "category": "shch70"
+  },
+  {
+    "name": "OptiDin ВМ63 - 1 полюс",
+    "original_file": "OptiDin ВМ63 - 1 полюс.dxf",
+    "svg_file": "components/circuit_breakers/OptiDin ВМ63 - 1 полюс.svg",
+    "width_mm": 18,
+    "height_mm": 90,
+    "type": "component",
+    "category": "circuit_breakers",
+    "poles": 1
+  },
+  {
+    "name": "OptiDin ВМ63 - 2 полюса",
+    "original_file": "OptiDin ВМ63 - 2 полюса.dxf",
+    "svg_file": "components/circuit_breakers/OptiDin ВМ63 - 2 полюса.svg",
+    "width_mm": 18,
+    "height_mm": 90,
+    "type": "component",
+    "category": "circuit_breakers",
+    "poles": 1
+  },
+  {
+    "name": "OptiDin ВМ63 - 3 полюса",
+    "original_file": "OptiDin ВМ63 - 3 полюса.dxf",
+    "svg_file": "components/circuit_breakers/OptiDin ВМ63 - 3 полюса.svg",
+    "width_mm": 18,
+    "height_mm": 90,
+    "type": "component",
+    "category": "circuit_breakers",
+    "poles": 1
+  },
+  {
+    "name": "Чертеж dwg PE-31120-0630",
+    "original_file": "Чертеж dwg PE-31120-0630.dxf",
+    "svg_file": "components/switches/Чертеж dwg PE-31120-0630.svg",
+    "width_mm": 18,
+    "height_mm": 90,
+    "type": "component",
+    "category": "switches",
+    "poles": 1
+  }
+]

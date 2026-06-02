@@ -1,0 +1,34 @@
+from pydantic_settings import BaseSettings
+from typing import List, Optional
+import os
+
+class Settings(BaseSettings):
+    # Только самое необходимое
+    database_url: str
+    
+    # Остальное с дефолтами
+    secret_key: str = "temp-secret-key"
+    debug: bool = False
+    
+    # CORS - используем allowed_origins как в main.py
+    allowed_origins: List[str] = [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000"
+    ]
+    
+    # Вычисляемые свойства (не конфликтуют с .env)
+    @property
+    def static_dir(self):
+        import app
+        return os.path.join(os.path.dirname(os.path.dirname(app.__file__)), "static")
+    
+    @property 
+    def models_dir(self):
+        return os.path.join(self.static_dir, "models")
+    
+    class Config:
+        env_file = ".env"
+        # Разрешаем дополнительные поля в .env
+        extra = "allow"
+
+settings = Settings()

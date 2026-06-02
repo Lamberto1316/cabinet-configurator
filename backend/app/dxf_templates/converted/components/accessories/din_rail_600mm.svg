@@ -1,0 +1,51 @@
+<!-- backend/app/dxf_templates/converted/components/accessories/din_rail_600mm.svg -->
+<svg width="600" height="7.5" viewBox="0 0 600 7.5" xmlns="http://www.w3.org/2000/svg">
+  <!-- Профиль DIN-рейки -->
+  <rect width="600" height="7.5" fill="#666" stroke="#333" stroke-width="0.3"/>
+  
+  <!-- Верхняя губа -->
+  <rect x="0" y="0" width="600" height="1" fill="#888"/>
+  
+  <!-- Центральная часть -->
+  <rect x="0" y="1" width="600" height="3.5" fill="#777"/>
+  
+  <!-- Нижняя губа -->
+  <rect x="0" y="4.5" width="600" height="1" fill="#888"/>
+  
+  <!-- Зажимы для модулей (каждые 18мм) -->
+  <g fill="#aaa">
+    <rect x="9" y="2.5" width="1" height="2.5"/>
+    <rect x="27" y="2.5" width="1" height="2.5"/>
+    <rect x="45" y="2.5" width="1" height="2.5"/>
+    <rect x="63" y="2.5" width="1" height="2.5"/>
+    <rect x="81" y="2.5" width="1" height="2.5"/>
+    <rect x="99" y="2.5" width="1" height="2.5"/>
+    <rect x="117" y="2.5" width="1" height="2.5"/>
+    <rect x="135" y="2.5" width="1" height="2.5"/>
+    <rect x="153" y="2.5" width="1" height="2.5"/>
+    <rect x="171" y="2.5" width="1" height="2.5"/>
+    <rect x="189" y="2.5" width="1" height="2.5"/>
+    <rect x="207" y="2.5" width="1" height="2.5"/>
+    <rect x="225" y="2.5" width="1" height="2.5"/>
+    <rect x="243" y="2.5" width="1" height="2.5"/>
+    <rect x="261" y="2.5" width="1" height="2.5"/>
+    <rect x="279" y="2.5" width="1" height="2.5"/>
+    <rect x="297" y="2.5" width="1" height="2.5"/>
+    <rect x="315" y="2.5" width="1" height="2.5"/>
+    <rect x="333" y="2.5" width="1" height="2.5"/>
+    <rect x="351" y="2.5" width="1" height="2.5"/>
+    <rect x="369" y="2.5" width="1" height="2.5"/>
+    <rect x="387" y="2.5" width="1" height="2.5"/>
+    <rect x="405" y="2.5" width="1" height="2.5"/>
+    <rect x="423" y="2.5" width="1" height="2.5"/>
+    <rect x="441" y="2.5" width="1" height="2.5"/>
+    <rect x="459" y="2.5" width="1" height="2.5"/>
+    <rect x="477" y="2.5" width="1" height="2.5"/>
+    <rect x="495" y="2.5" width="1" height="2.5"/>
+    <rect x="513" y="2.5" width="1" height="2.5"/>
+    <rect x="531" y="2.5" width="1" height="2.5"/>
+    <rect x="549" y="2.5" width="1" height="2.5"/>
+    <rect x="567" y="2.5" width="1" height="2.5"/>
+    <rect x="585" y="2.5" width="1" height="2.5"/>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+/* frontend/src/components/DualView2DVisualizer/DualView2DVisualizer.css */
+.dual-view-container {
+  display: flex;
+  height: 800px;
+  gap: 16px;
+  padding: 16px;
+  background-color: #f5f5f5;
+}
+
+.palette-sidebar {
+  width: 300px;
+  min-width: 300px;
+  overflow-y: auto;
+}
+
+.main-workspace {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.properties-sidebar {
+  width: 300px;
+  min-width: 300px;
+  overflow-y: auto;
+}
+
+.toolbar {
+  margin-bottom: 16px;
+  padding: 8px 16px;
+}
+
+.toolbar-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-areas-container {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  min-height: 0;
+}
+
+.assembly-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  transition: all 0.3s ease;
+}
+
+.assembly-area.active {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+.assembly-area.drag-over {
+  background-color: rgba(225, 245, 254, 0.3);
+}
+
+.area-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: white;
+  border-radius: 4px 4px 0 0;
+}
+
+.component-count {
+  color: #757575;
+  font-weight: normal;
+  margin-left: 4px;
+}
+
+.stage-container {
+  flex: 1;
+  background-color: white;
+  border-radius: 0 0 4px 4px;
+  overflow: hidden;
+}
+
+.konva-stage {
+  background-color: white;
+}
+
+/* Адаптивность */
+@media (max-width: 1600px) {
+  .palette-sidebar,
+  .properties-sidebar {
+    width: 250px;
+    min-width: 250px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .dual-view-container {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .palette-sidebar,
+  .properties-sidebar {
+    width: 100%;
+    height: 300px;
+  }
+  
+  .view-areas-container {
+    flex-direction: column;
+  }
+}

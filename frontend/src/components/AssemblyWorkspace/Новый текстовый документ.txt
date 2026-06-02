@@ -1,0 +1,38 @@
+
+AssemblyWorkspace.jsx:419 🔄 Основная загрузка сборки ID: f804dd65-fb9b-4f71-97ec-b1dc1f81def5
+AssemblyWorkspace.jsx:422 ✅ Ответ API: {data: {…}, status: 200, statusText: 'OK', headers: AxiosHeaders, config: {…}, …}
+AssemblyWorkspace.jsx:434 📏 Границы рабочей области: {minX: 0, minY: 0, maxX: 5000, maxY: 3000}
+AssemblyWorkspace.jsx:438 🏗️ Конфигурации шкафов: 1
+AssemblyWorkspace.jsx:154 📁 Генерация пути для внутренней: {name: 'ЩО-70 20-60-60', fileName: 'ЩО-70 20-60-60.svg', path: '/api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60.svg'}
+AssemblyWorkspace.jsx:154 📁 Генерация пути для двери: {name: 'ЩО-70 20-60-60', fileName: 'ЩО-70 20-60-60-дверь.svg', path: '/api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60-%D0%B4%D0%B2%D0%B5%D1%80%D1%8C.svg'}
+AssemblyWorkspace.jsx:486 ✅ Загружено: 1 внутренних, 1 дверных панелей
+AssemblyWorkspace.jsx:497 🏁 Основная загрузка завершена
+ScaledSVGViewer.jsx:32 📥 Загрузка SVG через cabinetApi: /api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60.svg
+cabinetApi.js:58 📥 Загрузка SVG через API: http://localhost:8000/api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60.svg
+ScaledSVGViewer.jsx:32 📥 Загрузка SVG через cabinetApi: /api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60-%D0%B4%D0%B2%D0%B5%D1%80%D1%8C.svg
+cabinetApi.js:113 🔄 Пробуем обычный SVG для двери: /api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60-%D0%B4%D0%B2%D0%B5%D1%80%D1%8C.svg
+cabinetApi.js:58 📥 Загрузка SVG через API: http://localhost:8000/api/dwg-templates/enclosures/%D0%A9%D0%9E-70%2020-60-60-%D0%B4%D0%B2%D0%B5%D1%80%D1%8C.svg
+LayeredCabinet.jsx:39 📦 Загрузка слоев для шкафа a8d9611c-dfa3-4dac-8987-7157565e76cc
+layersApi.js:15 📦 Загрузка слоев для шкафа a8d9611c-dfa3-4dac-8987-7157565e76cc {}
+cabinetApi.js:458 📡 Запрос компонентов с URLs...
+AssemblyWorkspace.jsx:1044 MUI: You are providing a disabled `button` child to the Tooltip component.
+A disabled element does not fire events.
+Tooltip needs to listen to the child element's events to display the title.
+AssemblyWorkspace.jsx:1050 MUI: You are providing a disabled `button` child to the Tooltip component.
+A disabled element does not fire events.
+Tooltip needs to listen to the child element's events to display the title.
+client.js:20 📤 API Request: GET http://localhost:8000/api/layers/cabinet/a8d9611c-dfa3-4dac-8987-7157565e76cc
+f804dd65-fb9b-4f71-97ec-b1dc1f81def5:1 Access to XMLHttpRequest at 'http://localhost:8000/api/components/with-urls' from origin 'http://localhost:3000' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+cabinetApi.js:15 API Error: Network Error
+cabinetApi.js:513 ❌ Ошибка загрузки компонентов: AxiosError {message: 'Network Error', name: 'AxiosError', code: 'ERR_NETWORK', config: {…}, request: XMLHttpRequest, …}
+cabinetApi.js:517 🔄 Пробуем обычные компоненты...
+cabinetApi.js:142  GET http://localhost:8000/api/components/with-urls net::ERR_FAILED 500 (Internal Server Error)
+cabinetApi.js:77 ✅ SVG загружен: 17061 байт
+cabinetApi.js:77 ✅ SVG загружен: 17098 байт
+client.js:39 📥 API Response: 200 /layers/cabinet/a8d9611c-dfa3-4dac-8987-7157565e76cc
+layersApi.js:19 ✅ Загружено слоев: 0
+LayeredCabinet.jsx:44 ✅ Загружено слоев: 0
+cabinetApi.js:138  GET http://localhost:8000/api/components/ 500 (Internal Server Error)
+cabinetApi.js:15 API Error: {detail: "Ошибка сервера: 'CabinetComponent' object has no attribute 'manufacturer'"}
+cabinetApi.js:541 ❌ Ошибка fallback: AxiosError {message: 'Request failed with status code 500', name: 'AxiosError', code: 'ERR_BAD_RESPONSE', config: {…}, request: XMLHttpRequest, …}
+EnhancedComponentPalette.jsx:219 📦 Загружено 1 компонентов
